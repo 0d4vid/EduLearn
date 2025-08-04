@@ -1,0 +1,220 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  avatar    String?
+  role      UserRole @default(STUDENT)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  enrollments Enrollment[]
+  progress    Progress[]
+  quizResults QuizResult[]
+
+  @@map("users")
+}
+
+model Course {
+  id          String   @id @default(cuid())
+  title       String
+  description String
+  thumbnail   String?
+  category    String
+  duration    Int?     // in minutes
+  difficulty  Difficulty @default(BEGINNER)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Relations
+  enrollments Enrollment[]
+  materials   CourseMaterial[]
+  quizzes     Quiz[]
+  progress    Progress[]
+  resources   Resource[]
+
+  @@map("courses")
+}
+
+model Enrollment {
+  id        String   @id @default(cuid())
+  userId    String
+  courseId  String
+  enrolledAt DateTime @default(now())
+  completedAt DateTime?
+  
+  // Relations
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  course Course @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseId])
+  @@map("enrollments")
+}
+
+model Progress {
+  id          String   @id @default(cuid())
+  userId      String
+  courseId    String
+  completed   Boolean  @default(false)
+  progress    Float    @default(0) // 0-100 percentage
+  lastAccessed DateTime @default(now())
+  
+  // Relations
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  course Course @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseId])
+  @@map("progress")
+}
+
+model Quiz {
+  id          String   @id @default(cuid())
+  title       String
+  description String?
+  courseId    String
+  timeLimit   Int?     // in minutes
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Relations
+  course     Course       @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  questions  Question[]
+  results    QuizResult[]
+
+  @@map("quizzes")
+}
+
+model Question {
+  id        String   @id @default(cuid())
+  quizId    String
+  text      String
+  order     Int
+  createdAt DateTime @default(now())
+
+  // Relations
+  quiz    Quiz     @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  options Option[]
+
+  @@map("questions")
+}
+
+model Option {
+  id         String  @id @default(cuid())
+  questionId String
+  text       String
+  isCorrect  Boolean @default(false)
+  order      Int
+
+  // Relations
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  answers  Answer[]
+
+  @@map("options")
+}
+
+model Answer {
+  id         String   @id @default(cuid())
+  quizResultId String
+  optionId   String
+  answeredAt DateTime @default(now())
+
+  // Relations
+  quizResult QuizResult @relation(fields: [quizResultId], references: [id], onDelete: Cascade)
+  option     Option     @relation(fields: [optionId], references: [id], onDelete: Cascade)
+
+  @@unique([quizResultId, optionId])
+  @@map("answers")
+}
+
+model QuizResult {
+  id        String   @id @default(cuid())
+  userId    String
+  quizId    String
+  score     Float    // 0-100 percentage
+  completed Boolean  @default(false)
+  startedAt DateTime @default(now())
+  completedAt DateTime?
+
+  // Relations
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  quiz    Quiz    @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  answers Answer[]
+
+  @@unique([userId, quizId])
+  @@map("quiz_results")
+}
+
+model CourseMaterial {
+  id        String           @id @default(cuid())
+  courseId  String
+  title     String
+  type      MaterialType
+  url       String
+  order     Int
+  createdAt DateTime         @default(now())
+
+  // Relations
+  course Course @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@map("course_materials")
+}
+
+model Resource {
+  id          String       @id @default(cuid())
+  title       String
+  type        ResourceType
+  url         String
+  category    String?
+  duration    Int?         // for videos in minutes
+  size        Int?         // for files in bytes
+  courseId    String?
+  createdAt   DateTime     @default(now())
+
+  // Relations
+  course Course? @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@map("resources")
+}
+
+enum UserRole {
+  STUDENT
+  INSTRUCTOR
+  ADMIN
+}
+
+enum Difficulty {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+}
+
+enum MaterialType {
+  VIDEO
+  PDF
+  DOCUMENT
+  LINK
+}
+
+enum ResourceType {
+  PDF
+  VIDEO
+  DOCUMENT
+  IMAGE
+}
