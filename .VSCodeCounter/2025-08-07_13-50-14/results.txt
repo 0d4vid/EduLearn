@@ -1,0 +1,165 @@
+Date : 2025-08-07 13:50:14
+Directory : c:\Users\LENOVO YOGA\Downloads\workspace
+Total : 94 files,  24342 codes, 163 comments, 1123 blanks, all 25628 lines
+
+Languages
++--------------------+------------+------------+------------+------------+------------+
+| language           | files      | code       | comment    | blank      | total      |
++--------------------+------------+------------+------------+------------+------------+
+| JSON               |          3 |     14,080 |          0 |          2 |     14,082 |
+| TypeScript JSX     |         62 |      8,147 |         98 |        749 |      8,994 |
+| TypeScript         |         20 |      1,392 |         55 |        184 |      1,631 |
+| Markdown           |          3 |        424 |          0 |        155 |        579 |
+| PostCSS            |          1 |        117 |          0 |          6 |        123 |
+| XML                |          1 |         97 |          6 |         15 |        118 |
+| JavaScript         |          2 |         44 |          4 |         10 |         58 |
+| JSON with Comments |          1 |         28 |          0 |          1 |         29 |
+| Ignore             |          1 |         13 |          0 |          1 |         14 |
++--------------------+------------+------------+------------+------------+------------+
+
+Directories
++-------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                      | files      | code       | comment    | blank      | total      |
++-------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                         |         94 |     24,342 |        163 |      1,123 |     25,628 |
+| . (Files)                                                                                 |         13 |     14,711 |         17 |        184 |     14,912 |
+| examples                                                                                  |          1 |        111 |          0 |         14 |        125 |
+| examples\websocket                                                                        |          1 |        111 |          0 |         14 |        125 |
+| prisma                                                                                    |          1 |        297 |         13 |         26 |        336 |
+| public                                                                                    |          1 |         97 |          6 |         15 |        118 |
+| src                                                                                       |         78 |      9,126 |        127 |        884 |     10,137 |
+| src\app                                                                                   |         21 |      3,721 |         92 |        285 |      4,098 |
+| src\app (Files)                                                                           |          3 |        310 |          6 |         20 |        336 |
+| src\app\account                                                                           |          1 |        494 |         17 |         39 |        550 |
+| src\app\api                                                                               |         10 |        694 |         19 |         92 |        805 |
+| src\app\api\auth                                                                          |          3 |         77 |          7 |         11 |         95 |
+| src\app\api\auth\[...nextauth]                                                            |          1 |          4 |          0 |          2 |          6 |
+| src\app\api\auth\demo                                                                     |          1 |         31 |          3 |          3 |         37 |
+| src\app\api\auth\register                                                                 |          1 |         42 |          4 |          6 |         52 |
+| src\app\api\courses                                                                       |          2 |        189 |          0 |         19 |        208 |
+| src\app\api\courses (Files)                                                               |          1 |         85 |          0 |         11 |         96 |
+| src\app\api\courses\[id]                                                                  |          1 |        104 |          0 |          8 |        112 |
+| src\app\api\enrollments                                                                   |          1 |        104 |          4 |         15 |        123 |
+| src\app\api\health                                                                        |          1 |          4 |          0 |          1 |          5 |
+| src\app\api\progress                                                                      |          1 |         88 |          1 |         14 |        103 |
+| src\app\api\quizzes                                                                       |          1 |        153 |          7 |         21 |        181 |
+| src\app\api\resources                                                                     |          1 |         79 |          0 |         11 |         90 |
+| src\app\courses                                                                           |          2 |        766 |         18 |         42 |        826 |
+| src\app\courses\[id]                                                                      |          2 |        766 |         18 |         42 |        826 |
+| src\app\courses\[id] (Files)                                                              |          1 |        378 |         12 |         16 |        406 |
+| src\app\courses\[id]\quiz                                                                 |          1 |        388 |          6 |         26 |        420 |
+| src\app\dashboard                                                                         |          1 |        280 |          6 |         11 |        297 |
+| src\app\explore                                                                           |          1 |        375 |          7 |         20 |        402 |
+| src\app\library                                                                           |          1 |        445 |          9 |         26 |        480 |
+| src\app\login                                                                             |          1 |        144 |          5 |         15 |        164 |
+| src\app\signup                                                                            |          1 |        213 |          5 |         20 |        238 |
+| src\components                                                                            |         51 |      5,126 |         25 |        548 |      5,699 |
+| src\components (Files)                                                                    |          1 |          5 |          0 |          2 |          7 |
+| src\components\layout                                                                     |          2 |        224 |         11 |         12 |        247 |
+| src\components\ui                                                                         |         48 |      4,897 |         14 |        534 |      5,445 |
+| src\hooks                                                                                 |          2 |        175 |          4 |         36 |        215 |
+| src\lib                                                                                   |          4 |        104 |          6 |         15 |        125 |
+| src\lib (Files)                                                                           |          3 |         36 |          4 |          9 |         49 |
+| src\lib\auth                                                                              |          1 |         68 |          2 |          6 |         76 |
++-------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| filename                                                                                  | language           | code       | comment    | blank      | total      |
++-------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| c:\Users\LENOVO YOGA\Downloads\workspace\.dockerignore                                    | Ignore             |         13 |          0 |          1 |         14 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\QUICK_SETUP.md                                   | Markdown           |         61 |          0 |         20 |         81 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\README.md                                        | Markdown           |        106 |          0 |         36 |        142 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\SETUP.md                                         | Markdown           |        257 |          0 |         99 |        356 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\components.json                                  | JSON               |         21 |          0 |          0 |         21 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\eslint.config.mjs                                | JavaScript         |         40 |          4 |          8 |         52 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\examples\websocket\page.tsx                      | TypeScript JSX     |        111 |          0 |         14 |        125 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\next.config.ts                                   | TypeScript         |         19 |          4 |          3 |         26 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\package-lock.json                                | JSON               |     13,953 |          0 |          1 |     13,954 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\package.json                                     | JSON               |        106 |          0 |          1 |        107 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\postcss.config.mjs                               | JavaScript         |          4 |          0 |          2 |          6 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\prisma\seed.ts                                   | TypeScript         |        297 |         13 |         26 |        336 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\public\logo.svg                                  | XML                |         97 |          6 |         15 |        118 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\server.ts                                        | TypeScript         |         40 |          9 |         10 |         59 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\account\page.tsx                         | TypeScript JSX     |        494 |         17 |         39 |        550 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\api\auth\[...nextauth]\route.ts          | TypeScript         |          4 |          0 |          2 |          6 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\api\auth\demo\route.ts                   | TypeScript         |         31 |          3 |          3 |         37 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\api\auth\register\route.ts               | TypeScript         |         42 |          4 |          6 |         52 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\api\courses\[id]\route.ts                | TypeScript         |        104 |          0 |          8 |        112 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\api\courses\route.ts                     | TypeScript         |         85 |          0 |         11 |         96 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\api\enrollments\route.ts                 | TypeScript         |        104 |          4 |         15 |        123 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\api\health\route.ts                      | TypeScript         |          4 |          0 |          1 |          5 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\api\progress\route.ts                    | TypeScript         |         88 |          1 |         14 |        103 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\api\quizzes\route.ts                     | TypeScript         |        153 |          7 |         21 |        181 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\api\resources\route.ts                   | TypeScript         |         79 |          0 |         11 |         90 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\courses\[id]\page.tsx                    | TypeScript JSX     |        378 |         12 |         16 |        406 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\courses\[id]\quiz\page.tsx               | TypeScript JSX     |        388 |          6 |         26 |        420 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\dashboard\page.tsx                       | TypeScript JSX     |        280 |          6 |         11 |        297 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\explore\page.tsx                         | TypeScript JSX     |        375 |          7 |         20 |        402 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\globals.css                              | PostCSS            |        117 |          0 |          6 |        123 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\layout.tsx                               | TypeScript JSX     |         49 |          0 |          5 |         54 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\library\page.tsx                         | TypeScript JSX     |        445 |          9 |         26 |        480 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\login\page.tsx                           | TypeScript JSX     |        144 |          5 |         15 |        164 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\page.tsx                                 | TypeScript JSX     |        144 |          6 |          9 |        159 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\app\signup\page.tsx                          | TypeScript JSX     |        213 |          5 |         20 |        238 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\auth-provider.tsx                 | TypeScript JSX     |          5 |          0 |          2 |          7 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\layout\authenticated-header.tsx   | TypeScript JSX     |        169 |          7 |          7 |        183 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\layout\unauthenticated-header.tsx | TypeScript JSX     |         55 |          4 |          5 |         64 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\accordion.tsx                  | TypeScript JSX     |         59 |          0 |          8 |         67 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\alert-dialog.tsx               | TypeScript JSX     |        143 |          0 |         15 |        158 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\alert.tsx                      | TypeScript JSX     |         60 |          0 |          7 |         67 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\aspect-ratio.tsx               | TypeScript JSX     |          8 |          0 |          4 |         12 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\avatar.tsx                     | TypeScript JSX     |         47 |          0 |          7 |         54 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\badge.tsx                      | TypeScript JSX     |         41 |          0 |          6 |         47 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\breadcrumb.tsx                 | TypeScript JSX     |         99 |          0 |         11 |        110 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\button.tsx                     | TypeScript JSX     |         54 |          0 |          6 |         60 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\calendar.tsx                   | TypeScript JSX     |        203 |          0 |         11 |        214 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\card.tsx                       | TypeScript JSX     |         83 |          0 |         10 |         93 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\carousel.tsx                   | TypeScript JSX     |        214 |          0 |         28 |        242 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\chart.tsx                      | TypeScript JSX     |        315 |          2 |         37 |        354 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\checkbox.tsx                   | TypeScript JSX     |         28 |          0 |          5 |         33 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\collapsible.tsx                | TypeScript JSX     |         28 |          0 |          6 |         34 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\command.tsx                    | TypeScript JSX     |        172 |          0 |         13 |        185 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\context-menu.tsx               | TypeScript JSX     |        234 |          0 |         19 |        253 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\dialog.tsx                     | TypeScript JSX     |        130 |          0 |         14 |        144 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\drawer.tsx                     | TypeScript JSX     |        122 |          0 |         14 |        136 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\dropdown-menu.tsx              | TypeScript JSX     |        239 |          0 |         19 |        258 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\form.tsx                       | TypeScript JSX     |        143 |          0 |         25 |        168 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\hover-card.tsx                 | TypeScript JSX     |         38 |          0 |          7 |         45 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\input-otp.tsx                  | TypeScript JSX     |         69 |          0 |          9 |         78 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\input.tsx                      | TypeScript JSX     |         18 |          0 |          4 |         22 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\label.tsx                      | TypeScript JSX     |         20 |          0 |          5 |         25 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\menubar.tsx                    | TypeScript JSX     |        257 |          0 |         20 |        277 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\navigation-menu.tsx            | TypeScript JSX     |        157 |          0 |         12 |        169 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\pagination.tsx                 | TypeScript JSX     |        117 |          0 |         11 |        128 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\popover.tsx                    | TypeScript JSX     |         41 |          0 |          8 |         49 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\progress.tsx                   | TypeScript JSX     |         27 |          0 |          5 |         32 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\radio-group.tsx                | TypeScript JSX     |         40 |          0 |          6 |         46 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\resizable.tsx                  | TypeScript JSX     |         50 |          0 |          7 |         57 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\scroll-area.tsx                | TypeScript JSX     |         53 |          0 |          6 |         59 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\select.tsx                     | TypeScript JSX     |        172 |          0 |         14 |        186 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\separator.tsx                  | TypeScript JSX     |         24 |          0 |          5 |         29 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\sheet.tsx                      | TypeScript JSX     |        126 |          0 |         14 |        140 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\sidebar.tsx                    | TypeScript JSX     |        660 |         12 |         55 |        727 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\skeleton.tsx                   | TypeScript JSX     |         11 |          0 |          3 |         14 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\slider.tsx                     | TypeScript JSX     |         58 |          0 |          6 |         64 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\sonner.tsx                     | TypeScript JSX     |         21 |          0 |          5 |         26 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\switch.tsx                     | TypeScript JSX     |         27 |          0 |          5 |         32 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\table.tsx                      | TypeScript JSX     |        105 |          0 |         12 |        117 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\tabs.tsx                       | TypeScript JSX     |         59 |          0 |          8 |         67 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\textarea.tsx                   | TypeScript JSX     |         15 |          0 |          4 |         19 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\toast.tsx                      | TypeScript JSX     |        116 |          0 |         13 |        129 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\toaster.tsx                    | TypeScript JSX     |         32 |          0 |          3 |         35 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\toggle-group.tsx               | TypeScript JSX     |         66 |          0 |          8 |         74 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\toggle.tsx                     | TypeScript JSX     |         42 |          0 |          6 |         48 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\components\ui\tooltip.tsx                    | TypeScript JSX     |         54 |          0 |          8 |         62 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\hooks\use-mobile.ts                          | TypeScript         |         15 |          0 |          5 |         20 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\hooks\use-toast.ts                           | TypeScript         |        160 |          4 |         31 |        195 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\lib\auth\config.ts                           | TypeScript         |         68 |          2 |          6 |         76 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\lib\db.ts                                    | TypeScript         |         10 |          0 |          3 |         13 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\lib\socket.ts                                | TypeScript         |         21 |          4 |          4 |         29 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\src\lib\utils.ts                                 | TypeScript         |          5 |          0 |          2 |          7 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\tailwind.config.ts                               | TypeScript         |         63 |          0 |          2 |         65 |
+| c:\Users\LENOVO YOGA\Downloads\workspace\tsconfig.json                                    | JSON with Comments |         28 |          0 |          1 |         29 |
+| Total                                                                                     |                    |     24,342 |        163 |      1,123 |     25,628 |
++-------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
